@@ -1,0 +1,43 @@
+{
+  "epee_rongee": {
+    "nom": "Épée Rongée",
+    "couleur": "aqua",
+    "description": "Chaque coup te nourrit un peu",
+    "objet": "netherite_sword",
+    "degats": 12,
+    "coups_par_seconde": 1.6,
+    "usure": 1800,
+    "pouvoir": true
+  },
+  "canne_a_colle": {
+    "nom": "Canne à Colle",
+    "couleur": "dark_aqua",
+    "description": "Clic droit : crache une boule de colle qui ralentit tout le monde",
+    "objet": "carrot_on_a_stick",
+    "degats": 6,
+    "coups_par_seconde": 1.6
+  },
+  "grande_ventouse": {
+    "nom": "Grande Ventouse",
+    "couleur": "red",
+    "description": "Aspire les ennemis voisins sur ta cible",
+    "objet": "mace",
+    "degats": 17,
+    "coups_par_seconde": 0.9,
+    "usure": 2000,
+    "rarete": "epic",
+    "enchantements": {
+      "unbreaking": 2
+    },
+    "pouvoir": true
+  },
+  "tube_lubrifiant": {
+    "nom": "Tube de Lubrifiant",
+    "couleur": "yellow",
+    "description": "Clic droit sur le Goulot : ça passe. Ailleurs : ça glisse",
+    "objet": "carrot_on_a_stick",
+    "degats": 1,
+    "coups_par_seconde": 4,
+    "rarete": "epic"
+  }
+}

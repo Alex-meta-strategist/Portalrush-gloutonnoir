@@ -1,0 +1,14 @@
+# Crachecolle, animation « claque », pose 3
+scoreboard players set @s moteur.pose 4
+scoreboard players add @s moteur.suite 1
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0f,-1.18036f,-0.4179f],left_rotation:[-0.0742f,0f,0f,0.9972f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0f,-1.46556f,-1.3422f],left_rotation:[-0.0742f,0f,0f,0.9972f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0f,-0.80046f,0.0375f],left_rotation:[-0.3013f,0f,0f,0.9535f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0f,-0.40336f,-0.0489f],left_rotation:[-0.2971f,0f,0f,0.9548f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0f,-0.39996f,0.0551f],left_rotation:[-0.2971f,0f,0f,0.9548f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0f,-0.20666f,0.3073f],left_rotation:[-0.3097f,0f,0f,0.9508f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.1875f,0.06494f,-0.3165f],left_rotation:[-0.4167f,0f,0f,0.909f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.1875f,0.06494f,-0.3165f],left_rotation:[-0.4167f,0f,0f,0.909f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.0058f,-0.70036f,-0.2397f],left_rotation:[0.2174f,-0.0133f,-0.0596f,0.9742f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.0884f,0.16944f,-0.4433f],left_rotation:[-0.4117f,0.0252f,-0.0556f,0.9093f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s run function moteur:deplacement/viser

@@ -1,0 +1,14 @@
+# Digérouille, animation « death », pose 17
+scoreboard players set @s moteur.pose 33
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.0177f,-1.75237f,1.3509f],left_rotation:[0.5281f,-0.2385f,-0.2613f,0.7719f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.1774f,-2.11677f,1.56f],left_rotation:[-0.6784f,0.2021f,0.0774f,0.702f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.1086f,-2.01467f,2.167f],left_rotation:[-0.1193f,0.208f,-0.0598f,0.969f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.1183f,-2.15927f,1.3384f],left_rotation:[-0.6558f,-0.2845f,-0.3447f,0.6084f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.5223f,-1.90157f,1.6489f],left_rotation:[-0.7277f,-0.2751f,-0.3703f,0.5077f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.1772f,-2.12317f,0.0203f],left_rotation:[0.786f,-0.008f,-0.0892f,0.6117f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.1982f,-1.96597f,-0.2859f],left_rotation:[0.9102f,-0.0298f,-0.0849f,0.4043f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.2f,-1.94677f,-0.3895f],left_rotation:[0.6414f,0.0003f,0.0001f,0.7672f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os13] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.1924f,-1.94197f,-0.2795f],left_rotation:[0.8559f,-0.0408f,-0.0109f,0.5155f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os14] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.1998f,-1.94857f,-0.4014f],left_rotation:[0.6427f,0f,0f,0.7661f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute if block ~ ~-2.479 ~ #minecraft:air run tp @s ~ ~-0.5 ~

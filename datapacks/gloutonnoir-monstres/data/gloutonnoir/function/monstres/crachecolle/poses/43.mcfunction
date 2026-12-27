@@ -1,0 +1,11 @@
+# Crachecolle, animation « death », pose 12
+scoreboard players set @s moteur.pose 44
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[0f,-1.36166f,-0.2716f],left_rotation:[0f,0f,0f,1f],scale:[1.6362f,0.1638f,1.4487f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[0.0334f,-1.33336f,0.8089f],left_rotation:[0.5272f,-0.1119f,-0.1749f,0.824f],scale:[1.3932f,1.2658f,0.5897f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-0.0079f,-1.34266f,1.359f],left_rotation:[0.7449f,-0.1581f,-0.1346f,0.634f],scale:[1.3932f,1.4221f,0.4334f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-0.0745f,-1.35766f,1.2471f],left_rotation:[0.7449f,-0.1581f,-0.1346f,0.634f],scale:[0.5089f,0.5195f,0.1583f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-0.2822f,-1.40446f,1.1704f],left_rotation:[0.7449f,-0.1581f,-0.1346f,0.634f],scale:[1.3932f,1.4221f,0.4334f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-0.3976f,-1.34516f,2.0825f],left_rotation:[0.6703f,-0.1745f,-0.1235f,0.7107f],scale:[1.3881f,1.4429f,0.4177f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[0.15f,-1.37036f,2.0812f],left_rotation:[0.6732f,-0.1844f,-0.1147f,0.7068f],scale:[1.386f,1.4443f,0.4184f],right_rotation:[0f,0f,0f,1f]}}
+execute if block ~ ~-1.703 ~ #minecraft:air run tp @s ~ ~-0.5 ~

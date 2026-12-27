@@ -1,0 +1,9 @@
+# Gluargantua, animation « plat_ventre », pose 10
+scoreboard players set @s moteur.pose 169
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0f,-2.3123f,-0.9419f],left_rotation:[-0.2156f,0f,0f,0.9765f],scale:[1.0607f,1.0345f,1.0555f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-0.3631f,-3.2812f,-4.2592f],left_rotation:[-0.0243f,-0.0992f,0.0468f,0.9937f],scale:[0.9999f,0.9938f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os14] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-0.7829f,-0.1446f],left_rotation:[-0.363f,0f,0f,0.9318f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.6871f,1.4531f,-2.097f],left_rotation:[-0.6307f,0.0092f,0.1247f,0.7659f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.6871f,1.4531f,-2.097f],left_rotation:[-0.6307f,-0.0092f,-0.1247f,0.7659f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os24] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.0032f,-0.6907f,-0.0753f],left_rotation:[-0.1456f,0.0565f,-0.127f,0.9795f],scale:[1.04f,1.04f,1.04f],right_rotation:[0f,0f,0f,1f]}}

@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Elle ne mâche pas"
+                },
+                "author": "Péronne, n° 4 812",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "J'ai compris où nous étions en regardant le lac.\n\nCe n'est pas de l'eau. Ma cuillère y a fondu, et c'était une bonne cuillère."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ce trou est un slime. Il est si vieux que l'herbe a poussé dessus.\n\nLe cristal rouge, c'est son appât. Il pêche, voilà tout."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Il n'est pas méchant. Il a faim, et il a le temps.\n\nTu peux même sauter : il avale tout rond, il ne mâche jamais."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Reste loin des escargots qui portent un coffre.\n\nLe coffre était à quelqu'un. L'escargot le sait très bien."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

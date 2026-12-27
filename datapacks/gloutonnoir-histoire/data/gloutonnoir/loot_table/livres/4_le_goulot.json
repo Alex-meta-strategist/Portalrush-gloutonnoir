@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Le Goulot"
+                },
+                "author": "Péronne, n° 4 812",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Tout en bas, il y a la sortie. On l'appelle le Goulot.\n\nIl est large comme une personne qui rentre le ventre."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le tout premier à essayer s'appelait Hubrel le Large. Il avait une armure complète, et son bouclier dans le dos.\n\nIl est resté coincé."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le deuxième a poussé. Le troisième a poussé le deuxième.\n\nAu bout de cent ans, cela faisait une très longue personne."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Un matin, elle s'est levée. Elle a pris les bottes de tout le monde et elle s'est assise sur le trou.\n\nLes chenilles, d'habitude, deviennent autre chose. Pas elle : elle ne peut pas sortir."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

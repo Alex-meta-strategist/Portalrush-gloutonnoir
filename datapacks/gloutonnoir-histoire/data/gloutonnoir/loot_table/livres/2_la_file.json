@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "La file"
+                },
+                "author": "Péronne, n° 4 812",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Nous sommes des gens organisés.\n\nOn ne pousse pas. On ne double pas. Si quelqu'un fond, on garde sa place une semaine."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les premiers jours, tu perds tes bottes. C'est normal, elles collent.\n\nEnsuite tu perds l'envie de remonter. Ça, on ne le remarque pas."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ceux qu'on appelle Digérouilles étaient très polis, avant.\n\nIls ont oublié leur nom, mais jamais leur numéro. Ne fais pas semblant de doubler."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

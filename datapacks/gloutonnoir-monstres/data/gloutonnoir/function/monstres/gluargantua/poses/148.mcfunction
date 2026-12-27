@@ -1,0 +1,14 @@
+# Gluargantua, animation « morsure », pose 7
+scoreboard players set @s moteur.pose 149
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os14] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.8364f,0.5927f],left_rotation:[-0.3224f,0f,0f,0.9466f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.0969f,-2.2847f,1.2692f],left_rotation:[-0.2002f,-0.1095f,0.0534f,0.9722f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os16] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.0969f,-2.2847f,1.2692f],left_rotation:[-0.2002f,0.1095f,-0.0534f,0.9722f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os17] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,0.1354f,-0.0369f],left_rotation:[-0.3162f,0f,0f,0.9487f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os18] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[0f,-0.2477f,1.2892f],left_rotation:[-0.3215f,0f,0f,0.9469f],scale:[1.05f,1.3475f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.0968f,1.1062f],left_rotation:[-0.0061f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os20] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.9096f,-0.2896f,1.4583f],left_rotation:[-0.3044f,0.2563f,-0.0856f,0.9134f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os21] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.9096f,-0.2896f,1.4583f],left_rotation:[-0.3044f,-0.2563f,0.0856f,0.9134f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.7042f,0.7065f,-0.8012f],left_rotation:[-0.5632f,-0.0064f,0.1466f,0.8132f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.7042f,0.7065f,-0.8012f],left_rotation:[-0.5632f,0.0064f,-0.1466f,0.8132f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s run function moteur:deplacement/viser

@@ -1,0 +1,11 @@
+# Gluargantua, animation « avale », pose 28
+scoreboard players set @s moteur.pose 29
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-0.4375f,-2.55601f,-1.5312f],left_rotation:[0f,0f,0f,1f],scale:[1.0977f,1.0921f,1.0921f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-0.4947f,-3.28711f,-1.4728f],left_rotation:[-0.035f,-0.0548f,-0.0297f,0.9974f],scale:[1.0051f,1f,1.0001f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.75f,-4.01461f,-2.7062f],left_rotation:[0f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.5f,-4.03171f,-4.1438f],left_rotation:[0f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os13] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.25f,-3.88401f,-5.3938f],left_rotation:[0f,0f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0f,-1.61601f,1.7979f],left_rotation:[0.1103f,0f,0f,0.9939f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.757f,0.78959f,1.0364f],left_rotation:[-0.229f,-0.011f,0.1673f,0.9589f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.757f,0.78959f,1.0364f],left_rotation:[-0.229f,0.011f,-0.1673f,0.9589f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

@@ -1,0 +1,15 @@
+# Gluargantua, animation « avale », pose 10
+scoreboard players set @s moteur.pose 11
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os14] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-2.13129f,0.9504f],left_rotation:[-0.1917f,0f,0f,0.9814f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.0217f,-2.62459f,1.1194f],left_rotation:[0.3556f,-0.0899f,0.0844f,0.9265f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os16] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.0217f,-2.62459f,1.1194f],left_rotation:[0.3556f,0.0899f,-0.0844f,0.9265f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os17] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-0.03119f,0.6406f],left_rotation:[-0.2576f,0f,0f,0.9663f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os18] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[0f,-0.55929f,1.811f],left_rotation:[-0.291f,0f,0f,0.9567f],scale:[1.06f,1.4255f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.46639f,1.6222f],left_rotation:[0.1085f,0f,0f,0.9941f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os20] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.8762f,-0.65599f,2.0538f],left_rotation:[-0.2445f,0.3039f,-0.0811f,0.9172f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os21] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.8762f,-0.65599f,2.0538f],left_rotation:[-0.2445f,-0.3039f,0.0811f,0.9172f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.7207f,0.56491f,-0.0747f],left_rotation:[-0.5566f,-0.0163f,0.1687f,0.8133f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.7207f,0.56491f,-0.0747f],left_rotation:[-0.5566f,0.0163f,-0.1687f,0.8133f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s run function moteur:deplacement/viser
+execute on vehicle at @s rotated ~ 0 run function gloutonnoir:monstres/gluargantua/coup/avale_16

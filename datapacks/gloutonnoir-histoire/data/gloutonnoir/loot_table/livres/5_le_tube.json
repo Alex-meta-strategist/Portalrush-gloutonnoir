@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Le tube"
+                },
+                "author": "Péronne, n° 4 812",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Derrière moi, au numéro 4 813, il y avait un petit marchand de graisse à charrette. Il s'appelait Onctin."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Il répétait : « Mais j'ai ce qu'il faut ! » Il montrait un tube.\n\nNous lui avons dit d'attendre son tour, comme tout le monde."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Quand on a appelé son numéro, il ne restait de lui qu'un chapeau.\n\nLa chenille a tout avalé, le chapeau et le tube."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le tube, elle n'arrive pas à le digérer. Il glisse. On le voit briller dans sa gorge.\n\nCela fait 212 ans que la solution est là, et qu'elle est assise dessus."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Si tu le récupères, presse-le sur le Goulot et ne me cherche pas.\n\nMais si tu passes, dis-moi ce qu'il y a après. Je garde ta place."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

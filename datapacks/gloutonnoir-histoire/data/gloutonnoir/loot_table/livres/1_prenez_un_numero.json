@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Prenez un numéro"
+                },
+                "author": "Péronne, n° 4 812",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Je m'appelle Péronne. J'ai le numéro 4 812.\n\nJe suis venue pour passer au niveau suivant, comme tout le monde."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "C'est facile à trouver. Il y a un cristal rouge, et sous le cristal, un trou.\n\nLe panneau dit : « En bas ». Le panneau ne ment pas."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le niveau suivant est vraiment en bas.\n\nC'est seulement qu'on n'y arrive jamais."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "J'ai demandé combien de temps il fallait attendre.\n\nLe monsieur devant moi a réfléchi. Il n'avait plus d'oreilles. Il a dit : « Moi, ça avance bien. »"
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

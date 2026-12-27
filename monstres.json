@@ -1,0 +1,978 @@
+{
+ "monstres": {
+  "collegoutte": {
+   "nom": "Collegoutte",
+   "couleur": "aqua",
+   "corps": "ravager",
+   "echelle": 0.5,
+   "vie": 34,
+   "armure": 2,
+   "vitesse": 0.3,
+   "vue": 34,
+   "stabilite": 0.05,
+   "garde": {
+    "reveil": 20,
+    "pas": 0.17
+   },
+   "distances": {
+    "arret": 1.5,
+    "proche": 2.3,
+    "moyen": 3.6,
+    "loin": 9.5
+   },
+   "sons": {
+    "repos": [
+     "entity.slime.squish_small",
+     1,
+     0.9
+    ],
+    "blesse": [
+     "entity.slime.hurt_small",
+     1.2,
+     0.9
+    ],
+    "mort": [
+     "entity.slime.death_small",
+     1.4,
+     0.8
+    ]
+   },
+   "attaques": {
+    "spawn": {
+     "vise": 0,
+     "coups": {
+      "1": [
+       {
+        "son": [
+         "entity.slime.squish",
+         1,
+         0.6
+        ]
+       },
+       {
+        "particules": [
+         "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+         "~ ~.3 ~",
+         ".5 .2 .5",
+         0.1,
+         30
+        ]
+       }
+      ],
+      "6": [
+       {
+        "son": [
+         "entity.slime.jump_small",
+         1,
+         0.8
+        ]
+       }
+      ]
+     },
+     "repos": [
+      6,
+      16
+     ]
+    },
+    "bisou": {
+     "vise": 5,
+     "coups": {
+      "5": [
+       {
+        "son": [
+         "entity.slime.jump_small",
+         1,
+         1.1
+        ]
+       }
+      ],
+      "8": [
+       {
+        "frappe": [
+         "^ ^.6 ^1.3",
+         1.7,
+         7
+        ]
+       },
+       {
+        "son": [
+         "entity.slime.attack",
+         1,
+         1.1
+        ]
+       },
+       {
+        "particules": [
+         "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+         "^ ^.5 ^1.4",
+         ".3 .3 .3",
+         0.1,
+         14
+        ]
+       }
+      ]
+     },
+     "repos": [
+      10,
+      20
+     ]
+    }
+   },
+   "saut": {
+    "cri": [
+     "entity.slime.squish_small",
+     1.2,
+     0.6
+    ],
+    "morsure": [
+     {
+      "frappe": [
+       "^ ^.6 ^.9",
+       1.8,
+       9
+      ]
+     },
+     "effect give @a[tag=moteur.proie,distance=..2.2] minecraft:slowness 2 1 true",
+     {
+      "son": [
+       "entity.slime.attack",
+       1.2,
+       0.8
+      ]
+     }
+    ],
+    "choc": [
+     {
+      "son": [
+       "entity.slime.squish",
+       1.2,
+       0.9
+      ]
+     },
+     {
+      "particules": [
+       "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+       "~ ~.1 ~",
+       ".7 .1 .7",
+       0.1,
+       26
+      ]
+     }
+    ]
+   },
+   "choix": [
+    {
+     "quand": "proche",
+     "action": "bisou"
+    },
+    {
+     "quand": "saut",
+     "chance": 45,
+     "action": "pounce"
+    }
+   ],
+   "butin": [
+    {
+     "objet": "slime_ball",
+     "min": 1,
+     "max": 3
+    },
+    {
+     "objet": "gold_nugget",
+     "min": 1,
+     "max": 6
+    },
+    {
+     "objet": "bone",
+     "min": 0,
+     "max": 2
+    }
+   ]
+  },
+  "digerouille": {
+   "nom": "Digérouille",
+   "couleur": "gold",
+   "corps": "husk",
+   "echelle": 1.05,
+   "vie": 56,
+   "armure": 8,
+   "vitesse": 0.2,
+   "vue": 32,
+   "stabilite": 0.45,
+   "accelere": true,
+   "garde": {
+    "reveil": 17,
+    "pas": 0.13
+   },
+   "distances": {
+    "arret": 1.8,
+    "proche": 2.9,
+    "moyen": 4.2,
+    "loin": 8
+   },
+   "sons": {
+    "repos": [
+     "entity.drowned.ambient",
+     1,
+     0.7
+    ],
+    "blesse": [
+     "entity.drowned.hurt",
+     1,
+     0.75
+    ],
+    "mort": [
+     "entity.drowned.death",
+     1.2,
+     0.6
+    ]
+   },
+   "attaques": {
+    "attack": {
+     "vise": 8,
+     "coups": {
+      "4": [
+       {
+        "son": [
+         "item.armor.equip_chain",
+         1,
+         0.6
+        ]
+       }
+      ],
+      "11": [
+       {
+        "son": [
+         "entity.player.attack.sweep",
+         1,
+         0.7
+        ]
+       }
+      ],
+      "12": [
+       {
+        "frappe": [
+         "^ ^1 ^1.8",
+         2.1,
+         9
+        ]
+       },
+       {
+        "son": [
+         "entity.player.attack.strong",
+         1,
+         0.7
+        ]
+       },
+       {
+        "particules": [
+         "block{block_state:\"minecraft:cyan_wool\"}",
+         "^ ^1 ^1.9",
+         ".3 .4 .3",
+         0.1,
+         12
+        ]
+       }
+      ]
+     },
+     "repos": [
+      14,
+      26
+     ]
+    },
+    "swing": {
+     "vise": 9,
+     "coups": {
+      "5": [
+       {
+        "son": [
+         "item.armor.equip_iron",
+         1,
+         0.6
+        ]
+       }
+      ],
+      "13": [
+       {
+        "son": [
+         "entity.player.attack.sweep",
+         1.2,
+         0.6
+        ]
+       }
+      ],
+      "14": [
+       {
+        "frappe": [
+         "^ ^1.1 ^1.7",
+         2.5,
+         8
+        ]
+       },
+       {
+        "son": [
+         "entity.player.attack.strong",
+         1,
+         0.8
+        ]
+       },
+       {
+        "particules": [
+         "sweep_attack",
+         "^ ^1.1 ^1.9",
+         ".9 .2 .5",
+         0,
+         4
+        ]
+       }
+      ]
+     },
+     "repos": [
+      14,
+      26
+     ]
+    }
+   },
+   "choix": [
+    {
+     "quand": "proche",
+     "chance": 45,
+     "action": "swing"
+    },
+    {
+     "quand": "proche",
+     "action": "attack"
+    }
+   ],
+   "butin": [
+    {
+     "objet": "iron_ingot",
+     "min": 1,
+     "max": 4
+    },
+    {
+     "objet": "slime_ball",
+     "min": 0,
+     "max": 2
+    },
+    {
+     "objet": "emerald",
+     "min": 1,
+     "max": 3,
+     "chance": 0.35
+    },
+    {
+     "objet": "paper",
+     "min": 1,
+     "max": 1
+    }
+   ]
+  },
+  "crachecolle": {
+   "nom": "Crachecolle",
+   "couleur": "dark_aqua",
+   "corps": "ravager",
+   "echelle": 0.62,
+   "vie": 58,
+   "armure": 5,
+   "vitesse": 0.17,
+   "vue": 42,
+   "stabilite": 0.7,
+   "garde": {
+    "reveil": 25,
+    "pas": 0.11
+   },
+   "distances": {
+    "arret": 2.4,
+    "proche": 3.1,
+    "moyen": 4.6,
+    "loin": 20
+   },
+   "sons": {
+    "repos": [
+     "entity.slime.squish",
+     1,
+     0.6
+    ],
+    "blesse": [
+     "entity.slime.hurt",
+     1.1,
+     0.8
+    ],
+    "mort": [
+     "entity.slime.death",
+     1.4,
+     0.6
+    ]
+   },
+   "attaques": {
+    "crache": {
+     "vise": 14,
+     "coups": {
+      "3": [
+       {
+        "son": [
+         "entity.llama.ambient",
+         0.8,
+         0.6
+        ]
+       }
+      ],
+      "9": [
+       {
+        "son": [
+         "entity.puffer_fish.blow_up",
+         1.2,
+         0.7
+        ]
+       }
+      ],
+      "16": [
+       {
+        "pouvoir": "crachat_lancer"
+       }
+      ]
+     },
+     "repos": [
+      30,
+      54
+     ]
+    },
+    "claque": {
+     "vise": 8,
+     "coups": {
+      "5": [
+       {
+        "son": [
+         "block.chest.open",
+         1.2,
+         0.7
+        ]
+       }
+      ],
+      "11": [
+       {
+        "frappe": [
+         "^ ^.9 ^2",
+         2.3,
+         9
+        ]
+       },
+       {
+        "son": [
+         "block.chest.close",
+         1.4,
+         0.6
+        ]
+       },
+       {
+        "son": [
+         "entity.slime.attack",
+         1,
+         0.7
+        ]
+       },
+       {
+        "particules": [
+         "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+         "^ ^.7 ^2",
+         ".5 .3 .5",
+         0.15,
+         20
+        ]
+       }
+      ]
+     },
+     "repos": [
+      18,
+      30
+     ]
+    }
+   },
+   "choix": [
+    {
+     "quand": "proche",
+     "action": "claque"
+    },
+    {
+     "quand": "loin",
+     "chance": 90,
+     "action": "crache"
+    }
+   ],
+   "butin": [
+    {
+     "objet": "slime_ball",
+     "min": 2,
+     "max": 5
+    },
+    {
+     "objet": "gold_ingot",
+     "min": 1,
+     "max": 4
+    },
+    {
+     "objet": "diamond",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25
+    },
+    {
+     "objet": "experience_bottle",
+     "min": 1,
+     "max": 4,
+     "chance": 0.6
+    }
+   ]
+  },
+  "gluargantua": {
+   "nom": "Gluargantua",
+   "couleur": "aqua",
+   "corps": "ravager",
+   "echelle": 1.9,
+   "vie": 1000,
+   "armure": 7,
+   "vitesse": 0.21,
+   "vue": 60,
+   "stabilite": 1,
+   "chef": true,
+   "craint_pas_le_feu": true,
+   "garde": {
+    "reveil": 30,
+    "pas": 0.15
+   },
+   "distances": {
+    "arret": 3.4,
+    "proche": 5.4,
+    "moyen": 8.8,
+    "loin": 28
+   },
+   "sons": {
+    "repos": [
+     "entity.warden.heartbeat",
+     1.6,
+     0.6
+    ],
+    "blesse": [
+     "entity.slime.hurt",
+     1.6,
+     0.5
+    ],
+    "mort": [
+     "entity.warden.death",
+     2,
+     0.7
+    ]
+   },
+   "attaques": {
+    "morsure": {
+     "vise": 11,
+     "coups": {
+      "3": [
+       {
+        "son": [
+         "entity.warden.ambient",
+         1.4,
+         0.8
+        ]
+       }
+      ],
+      "13": [
+       {
+        "son": [
+         "entity.player.attack.sweep",
+         1.4,
+         0.4
+        ]
+       }
+      ],
+      "15": [
+       {
+        "frappe": [
+         "^ ^1 ^4",
+         2.8,
+         16
+        ]
+       },
+       {
+        "son": [
+         "entity.evoker_fangs.attack",
+         1.6,
+         0.5
+        ]
+       },
+       {
+        "son": [
+         "entity.slime.attack",
+         1.6,
+         0.5
+        ]
+       },
+       {
+        "particules": [
+         "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+         "^ ^.6 ^4",
+         "1 .5 1",
+         0.2,
+         50
+        ]
+       }
+      ]
+     },
+     "repos": [
+      18,
+      32
+     ]
+    },
+    "toupie": {
+     "vise": 4,
+     "coups": {
+      "2": [
+       {
+        "son": [
+         "entity.slime.squish",
+         1.6,
+         0.4
+        ]
+       }
+      ],
+      "9": [
+       {
+        "son": [
+         "entity.breeze.wind_burst",
+         1.2,
+         0.6
+        ]
+       }
+      ],
+      "14": [
+       {
+        "pouvoir": "queue"
+       }
+      ],
+      "18": [
+       {
+        "pouvoir": "queue"
+       }
+      ],
+      "22": [
+       {
+        "pouvoir": "queue"
+       }
+      ]
+     },
+     "repos": [
+      22,
+      38
+     ]
+    },
+    "plat_ventre": {
+     "vise": 16,
+     "coups": {
+      "4": [
+       {
+        "son": [
+         "entity.warden.roar",
+         1,
+         0.8
+        ]
+       }
+      ],
+      "26": [
+       {
+        "frappe": [
+         "^ ^.8 ^3.6",
+         3.2,
+         17
+        ]
+       },
+       {
+        "son": [
+         "entity.generic.explode",
+         1.4,
+         0.7
+        ]
+       },
+       {
+        "son": [
+         "entity.slime.squish",
+         2,
+         0.4
+        ]
+       },
+       {
+        "particules": [
+         "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+         "^ ^.2 ^3.6",
+         "1.6 .2 1.6",
+         0.3,
+         110
+        ]
+       },
+       {
+        "pouvoir": "onde_1"
+       }
+      ],
+      "29": [
+       {
+        "pouvoir": "onde_2"
+       }
+      ],
+      "32": [
+       {
+        "pouvoir": "onde_3"
+       }
+      ],
+      "35": [
+       {
+        "pouvoir": "onde_4"
+       }
+      ],
+      "38": [
+       {
+        "pouvoir": "onde_5"
+       }
+      ]
+     },
+     "repos": [
+      30,
+      48
+     ]
+    },
+    "postillons": {
+     "vise": 14,
+     "revise": [
+      [
+       17,
+       23
+      ],
+      [
+       25,
+       31
+      ]
+     ],
+     "coups": {
+      "5": [
+       {
+        "son": [
+         "entity.puffer_fish.blow_up",
+         1.6,
+         0.4
+        ]
+       }
+      ],
+      "16": [
+       {
+        "pouvoir": "crachat_lancer"
+       }
+      ],
+      "21": [
+       {
+        "son": [
+         "entity.puffer_fish.blow_up",
+         1.4,
+         0.5
+        ]
+       }
+      ],
+      "24": [
+       {
+        "pouvoir": "crachat_lancer"
+       }
+      ],
+      "29": [
+       {
+        "son": [
+         "entity.puffer_fish.blow_up",
+         1.4,
+         0.5
+        ]
+       }
+      ],
+      "32": [
+       {
+        "pouvoir": "crachat_lancer"
+       }
+      ]
+     },
+     "repos": [
+      30,
+      50
+     ]
+    },
+    "avale": {
+     "vise": 17,
+     "coups": {
+      "3": [
+       {
+        "son": [
+         "entity.warden.sonic_charge",
+         1.6,
+         0.7
+        ]
+       }
+      ],
+      "8": [
+       {
+        "pouvoir": "aspirer"
+       }
+      ],
+      "12": [
+       {
+        "pouvoir": "aspirer"
+       }
+      ],
+      "16": [
+       {
+        "pouvoir": "aspirer"
+       }
+      ],
+      "20": [
+       {
+        "pouvoir": "avaler"
+       }
+      ],
+      "62": [
+       {
+        "pouvoir": "recracher"
+       }
+      ]
+     },
+     "repos": [
+      34,
+      54
+     ]
+    },
+    "division": {
+     "vise": 10,
+     "coups": {
+      "3": [
+       {
+        "son": [
+         "entity.warden.roar",
+         1.6,
+         0.6
+        ]
+       }
+      ],
+      "10": [
+       {
+        "particules": [
+         "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+         "~ ~2 ~",
+         "1.8 1.2 1.8",
+         0.2,
+         90
+        ]
+       }
+      ],
+      "18": [
+       {
+        "son": [
+         "entity.slime.squish",
+         2,
+         0.5
+        ]
+       }
+      ],
+      "26": [
+       {
+        "pouvoir": "renforts"
+       },
+       {
+        "son": [
+         "entity.generic.explode",
+         1.2,
+         0.9
+        ]
+       },
+       {
+        "particules": [
+         "block{block_state:\"minecraft:light_blue_stained_glass\"}",
+         "~ ~1.6 ~",
+         "2 1 2",
+         0.4,
+         150
+        ]
+       }
+      ]
+     },
+     "repos": [
+      36,
+      56
+     ],
+     "pause_pouvoir": 560
+    }
+   },
+   "choix": [
+    {
+     "quand": "pouvoir",
+     "vie_max": 680,
+     "action": "division"
+    },
+    {
+     "quand": "proche",
+     "chance": 24,
+     "action": "avale"
+    },
+    {
+     "quand": "proche",
+     "chance": 58,
+     "action": "morsure"
+    },
+    {
+     "quand": "moyen",
+     "chance": 76,
+     "action": "toupie"
+    },
+    {
+     "quand": "moyen",
+     "chance": 96,
+     "action": "plat_ventre"
+    },
+    {
+     "quand": "loin",
+     "chance": 60,
+     "action": "postillons"
+    }
+   ],
+   "butin": [
+    {
+     "objet": "diamond",
+     "min": 6,
+     "max": 12
+    },
+    {
+     "objet": "gold_ingot",
+     "min": 8,
+     "max": 18
+    },
+    {
+     "objet": "slime_block",
+     "min": 4,
+     "max": 10
+    },
+    {
+     "objet": "netherite_scrap",
+     "min": 2,
+     "max": 4
+    },
+    {
+     "objet": "golden_apple",
+     "min": 2,
+     "max": 5
+    }
+   ]
+  }
+ },
+ "charger": [
+  "scoreboard objectives add gloutonnoir.monstres.fin dummy",
+  "scoreboard players add #crachat moteur.var 0",
+  "scoreboard players add #avale moteur.var 0"
+ ],
+ "tick": [
+  "execute if score #crachat moteur.var >= #t moteur.var as @e[type=minecraft:snowball,tag=gloutonnoir.monstres.crachat] at @s run function gloutonnoir:monstres/crachecolle/pouvoir/crachat_vol",
+  "execute if score #avale moteur.var >= #t moteur.var as @e[type=minecraft:item_display,tag=gloutonnoir.monstres.siege] run function gloutonnoir:monstres/gluargantua/pouvoir/traverser",
+  "execute if score #q moteur.var matches 0 as @e[type=minecraft:item_display,tag=gloutonnoir.monstres.racine.gluargantua,scores={moteur.mort=1}] at @s run function gloutonnoir:monstres/gluargantua/pouvoir/fondre"
+ ]
+}

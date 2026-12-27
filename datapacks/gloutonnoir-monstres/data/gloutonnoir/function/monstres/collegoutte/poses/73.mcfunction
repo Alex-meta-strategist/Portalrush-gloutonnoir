@@ -1,0 +1,4 @@
+# Collegoutte, animation « spawn », pose 2
+scoreboard players set @s moteur.pose 74
+scoreboard players add @s moteur.suite 1
+execute on vehicle at @s rotated ~ 0 run function gloutonnoir:monstres/collegoutte/coup/spawn_1
