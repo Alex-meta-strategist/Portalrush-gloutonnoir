@@ -1,5 +1,5 @@
 # ... sauf si son habitant répond présent. Au 4e soupçon, il est déclaré vaincu.
-execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=gloutonnoir.habitant,tag=!gloutonnoir.v2,scores={moteur.mort=0}] at @s run function gardes:quitter
+execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=gloutonnoir.habitant,tag=!gloutonnoir.v3,scores={moteur.mort=0}] at @s run function gardes:quitter
 execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=gloutonnoir.habitant] run function gloutonnoir:habitants/absents/present
 execute if score #p0 gloutonnoir.absent matches 4.. if score #p0 gloutonnoir.etat matches 1 run scoreboard players set #p0 gloutonnoir.etat 2
 execute if score #p1 gloutonnoir.absent matches 4.. if score #p1 gloutonnoir.etat matches 1 run scoreboard players set #p1 gloutonnoir.etat 2

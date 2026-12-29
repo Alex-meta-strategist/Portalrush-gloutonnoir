@@ -9,7 +9,7 @@ Une île de [Portalrush](https://github.com/Alex-meta-strategist/Portalrush). Un
 ## Installer
 
 1. Copie le contenu de `monde/` dans un nouveau dossier de `saves/`.
-2. Dans son dossier `datapacks/`, copie les sept datapacks de `datapacks/`, puis les trois du socle ([Portalrush](https://github.com/Alex-meta-strategist/Portalrush)).
+2. Dans son dossier `datapacks/`, copie les huit datapacks de `datapacks/`, puis les quatre du socle ([Portalrush](https://github.com/Alex-meta-strategist/Portalrush)).
 3. Copie `resourcepacks/gloutonnoir-textures` dans ton dossier `resourcepacks`, puis active-le dans Options > Packs de ressources.
 4. Ouvre le monde. L'île se prépare en quelques secondes : panneaux, coincés, coffres.
 
@@ -45,9 +45,9 @@ On peut aussi sauter : au-dessus du lac, une chute ne fait pas mal. Le trou aval
 
 | Monstre | Points de vie | Nombre | Rôle |
 |---|---|---|---|
-| [Collegoutte](fiches/collegoutte.md) | 34 | 20 | Petite goutte qui bondit et ralentit |
-| [Digérouille](fiches/digerouille.md) | 56 | 18 | Aventurier à moitié digéré, lent et solide |
-| [Crachecolle](fiches/crachecolle.md) | 58 | 9 | Escargot-coffre, crache de la colle de loin |
+| [Collegoutte](fiches/collegoutte.md) | 70 | 20 | Petite goutte qui bondit et ralentit |
+| [Digérouille](fiches/digerouille.md) | 75 | 18 | Aventurier à moitié digéré, lent et solide |
+| [Crachecolle](fiches/crachecolle.md) | 80 | 9 | Escargot-coffre, crache de la colle de loin |
 | [Gluargantua](fiches/gluargantua.md) | 1000 | 1 | Le chef, une chenille qui avale les joueurs |
 
 ## Les objets
@@ -56,9 +56,9 @@ On peut aussi sauter : au-dessus du lac, une chute ne fait pas mal. Le trou aval
 
 | Objet | Dégâts | Pouvoir | Où |
 |---|---|---|---|
-| Épée Rongée | 12 | Chaque coup te nourrit et te soigne un peu | Coffres de la rampe |
-| Canne à Colle | 6 | Clic droit : une boule de colle (13) qui ralentit autour d'elle | Coffres de la Panse |
-| Grande Ventouse | 17 | Aspire les ennemis voisins sur la cible | Coffres des Boyaux |
+| Épée Rongée | 5 | Chaque coup te nourrit et te soigne un peu | Coffres de la rampe |
+| Canne à Colle | 3 | Clic droit : une boule de colle (13) qui ralentit autour d'elle | Coffres de la Panse |
+| Grande Ventouse | 9 | Aspire les ennemis voisins sur la cible | Coffres des Boyaux |
 | **Tube de Lubrifiant** | 1 | Sur le Goulot : il l'ouvre. Ailleurs : 8 s de vitesse, plus aucune colle, et les ennemis proches dérapent | Donné par Gluargantua à chaque joueur présent |
 
 ## Brancher l'île suivante
@@ -76,3 +76,7 @@ Quand un joueur passe l'anneau, l'île appelle `#gloutonnoir:niveau_suivant`. Ta
 | Un pouvoir, le lac, la chute, le Goulot, la Sortie | les dossiers `pouvoir/` et `gloutonnoir-trou` | rien |
 | Un coffre ou un livre | `loot_table/coffres/` et `loot_table/livres/` | rien |
 | La forme du trou | `terrain/fabriquer_trou.py`, après avoir déplacé `monde/` | ce script, puis `terrain/placer.py` |
+
+## Équilibrage
+
+Les points de vie et les dégâts de ce README sont ceux du jeu. Ils sont réglés après la fabrication des datapacks, par `serveur/equilibre/equilibre.py` du dépôt [Portalrush](https://github.com/Alex-meta-strategist/Portalrush) (la marque est dans `equilibre.json`). Les fiches `monstres.json` et `armes.json`, et les pages de `fiches/`, gardent les chiffres d'avant : si tu refabriques l'île, relance ensuite `bonus_armures.py`, puis `equilibre.py`.

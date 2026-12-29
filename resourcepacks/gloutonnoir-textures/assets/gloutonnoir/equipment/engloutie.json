@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "gloutonnoir:engloutie"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "gloutonnoir:engloutie"
+      }
+    ]
+  }
+}

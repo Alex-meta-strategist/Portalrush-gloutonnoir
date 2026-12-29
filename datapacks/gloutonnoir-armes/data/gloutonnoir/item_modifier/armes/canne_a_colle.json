@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Clic droit : crache une boule de colle qui ralentit tout le monde",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Rare, niveau 1",
+        "color": "#5ee6f0",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +7 Sculk",
+          "color": "#2fd6dc",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "gloutonnoir:canne_a_colle",
+      "affinites": {
+        "sculk": 7
+      }
+    },
+    "minecraft:rarity": "rare"
+  }
+}
