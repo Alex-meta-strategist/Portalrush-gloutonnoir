@@ -1,6 +1,6 @@
 # Gluargantua. Action « morsure », tick 15.
 tag @s add moteur.frappeur
-execute positioned ^ ^1 ^4 as @e[type=#moteur:cibles,distance=..2.8] run damage @s 16 minecraft:mob_attack by @n[tag=moteur.frappeur]
+execute positioned ^ ^1 ^4 as @e[type=#moteur:cibles,distance=..2.8] run function moteur:frapper {degats:3.8,magie:50,element:"sculk",par:"@n[tag=moteur.frappeur]"}
 tag @s remove moteur.frappeur
 playsound minecraft:entity.evoker_fangs.attack hostile @a[distance=..48] ~ ~ ~ 1.6 0.5
 playsound minecraft:entity.slime.attack hostile @a[distance=..48] ~ ~ ~ 1.6 0.5

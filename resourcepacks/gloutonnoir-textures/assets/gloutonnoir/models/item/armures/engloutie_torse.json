@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gloutonnoir:item/armures/engloutie_torse"
+  }
+}

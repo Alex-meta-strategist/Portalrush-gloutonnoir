@@ -1,6 +1,6 @@
 # Gluargantua. Sa queue balaie tout autour d'elle : il faut reculer, ou sauter.
 tag @s add moteur.frappeur
-execute as @e[type=#moteur:cibles,distance=1.5..6.4,tag=!gloutonnoir.monstres.avale] if predicate moteur:au_sol run damage @s 10 minecraft:mob_attack by @n[tag=moteur.frappeur]
+execute as @e[type=#moteur:cibles,distance=1.5..6.4,tag=!gloutonnoir.monstres.avale] if predicate moteur:au_sol run function moteur:frapper {degats:2.4,magie:50,element:"sculk",par:"@n[tag=moteur.frappeur]"}
 tag @s remove moteur.frappeur
 playsound minecraft:entity.player.attack.sweep hostile @a[distance=..48] ~ ~ ~ 1.6 0.4
 execute rotated ~0 0 run particle minecraft:block{block_state:"minecraft:light_blue_stained_glass"} ^ ^.4 ^5 .5 .3 .5 0.1 6 normal @a[distance=..64]

@@ -14,4 +14,4 @@ execute on passengers if entity @s[tag=moteur.os20] run data merge entity @s {st
 execute on passengers if entity @s[tag=moteur.os21] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[1.0806f,-1.38811f,3.1864f],left_rotation:[-0.1552f,-0.2651f,0.0423f,0.9507f],scale:[1.184f,1.184f,1.184f],right_rotation:[0f,0f,0f,1f]}}
 execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[-0.7372f,0.34229f,0.8836f],left_rotation:[-0.5918f,-0.0665f,0.1155f,0.795f],scale:[1.184f,1.184f,1.184f],right_rotation:[0f,0f,0f,1f]}}
 execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[0.7568f,0.33839f,0.884f],left_rotation:[-0.5908f,0.0661f,-0.1238f,0.7945f],scale:[1.184f,1.184f,1.184f],right_rotation:[0f,0f,0f,1f]}}
-execute if block ~ ~-4.599 ~ #minecraft:air run tp @s ~ ~-0.5 ~
+execute if block ~ ~-4.599 ~ #gloutonnoir:sous_le_corps run tp @s ~ ~-0.5 ~

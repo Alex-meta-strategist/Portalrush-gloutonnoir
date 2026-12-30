@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Aspire les ennemis voisins sur ta cible",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Épique, niveau 1",
+        "color": "#f07af0",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +10 Sculk",
+          "color": "#2fd6dc",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "gloutonnoir:grande_ventouse",
+      "affinites": {
+        "sculk": 10
+      }
+    },
+    "minecraft:rarity": "epic"
+  }
+}

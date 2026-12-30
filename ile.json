@@ -2,6 +2,7 @@
   "id": "gloutonnoir",
   "nom": "Gloutonnoir",
   "devise": "On y entre très facilement",
+  "niveau": 1,
   "depart": {
     "x": 42,
     "y": 234,
